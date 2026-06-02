@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barcode Generator</title>
+    <link rel="stylesheet" href="Barcode.css">
+    <link rel="shortcut icon" href="Favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="main">
+        <div class="sub-main">
+            <h4 class="Code">DinkLet</h4>
+            <div class="sub-main1">
+                <h2 class="text_colour">Barcode Generator</h2>
+                <h3>Enter Product ID Number to Generate Barcode</h3>
+                <input type="text" placeholder="Enter..." class="input-btn"> 
+                <button class="generate-btn">Submit</button>
+                <h6 class="text_Below">Developed By Swedish Marketing <br>Network</h6>
+                <svg class="barcode"></svg>
+             <div class="ChangeColour">
+              <div>
+                 <input type="radio" name="colours" id="orange">
+                 <label for="orange" class="Select_Colour" data-number="1"></label>
+              </div> 
+              <div>
+                 <input type="radio" name="colours" id="Tomato">
+                 <label for="orange" class="Select_Colour" data-number="2"></label>
+              </div> 
+
+              <div>
+                 <input type="radio" name="colours" id="Green">
+                 <label for="orange" class="Select_Colour" data-number="3"></label>
+              </div>
+              <div>
+                 <input type="radio" name="colours" id="blue">
+                 <label for="orange" class="Select_Colour" data-number="4"></label>
+              </div> 
+              <div>
+                 <input type="radio" name="colours" id="Purple">
+                 <label for="orange" class="Select_Colour" data-number="5"></label>
+              </div> 
+                   
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jsbarcode/3.12.1/JsBarcode.all.min.js" integrity="sha512-fLmJPYDfCIAZ0gpG/iiIzPw113KquhzI1bxG0XhiLYyqm8Ax2lEiq1h1qv2vafH9tLzkjm4HYRWSeKoGFH4xIw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="Barcode.js"></script>
+</body>
+</html>

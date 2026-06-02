@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    background-image: url(Background\ 2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.sub-main h4{
+    margin-top: 20px;
+    margin-left: 30px;
+    color: #ffad00;
+    font-size: 20px;
+}
+
+.sub-main1{
+     background-color: #26282a;
+     width: 405px;
+     height: 405px;
+     border-radius: 15px 0 0 15px;
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     padding: 40px;
+     opacity: 0.9;
+     
+}
+
+.sub-main1 h2{
+    color: #ffad00;
+}
+
+.sub-main1 h3{
+    margin-top: 10px;
+    color: #fff;
+}
+
+
+.sub-main1 input{
+    border: none;
+    outline: none;
+    width: 230px;
+    height: 30px;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+::placeholder{
+    padding: 3px;
+}
+
+button{
+    width: 90px;
+    height: 30px;
+    outline: none;
+    border: none;
+    background-color: #ffad00;
+    color: #fff;
+}
+
+.sub-main1 h6{
+    color: #ffad00;
+    margin-top: 7px;
+    font-size: 13px;
+    
+}
+
+.barcode{
+    margin-top: 20px;
+}
+
+.ChangeColour{
+    display: flex;
+}
+
+.ChangeColour input{
+    width: 17px;
+    display: inline-block;
+    margin: 5px;
+    
+    
+}
+
+.ChangeColour div input{
+    display: none;
+}
+
+.ChangeColour div label{
+    display: block;
+    margin: 5px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background-color: #ffad00;
+    cursor: pointer;
+}
+
+.ChangeColour div input:checked ~ label,
+.ChangeColour div label:hover{
+    border-radius: 5px solid #fff;
+}
+
+.ChangeColour div:nth-child(1) label{
+   background-color: #ffad00;
+}
+
+.ChangeColour div:nth-child(2) label{
+   background-color: #ff6347;
+}
+
+.ChangeColour div:nth-child(3) label{
+   background-color: #0bda51;
+}
+
+.ChangeColour div:nth-child(4) label{
+   background-color: #006994;
+}
+
+.ChangeColour div:nth-child(5) label{
+   background-color: #8339b3;
+}
+
